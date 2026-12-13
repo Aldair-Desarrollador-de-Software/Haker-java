@@ -25,19 +25,19 @@
 **1. Diálogo de entrada — se pide la URL a analizar:**
 
 <p align="center">
-  <img src="screenshot-01-input.png" alt="Diálogo pidiendo la URL" width="360">
+  <img width="292" height="72" alt="image" src="https://github.com/user-attachments/assets/985f8b27-dfd9-486a-8218-545a32b2c374" />
 </p>
 
 **2. Resultado del escaneo de puertos:**
 
 <p align="center">
-  <img src="screenshot-02-puertos.png" alt="Puertos abiertos detectados" width="320">
+  <img width="262" height="92" alt="image" src="https://github.com/user-attachments/assets/029c4b65-0aa1-45c6-a3f4-2b25aaaa2a27" />
 </p>
 
 **3. Resultado final del análisis (IP, servidor, cabeceras):**
 
 <p align="center">
-  <img src="screenshot.png" alt="Resultado del análisis de la URL" width="360">
+  <img width="296" height="192" alt="image" src="https://github.com/user-attachments/assets/045cc4d2-dcc8-4e73-82ea-19c9508a8baf" />
 </p>
 
 > Capturas tomadas compilando el proyecto con `javac`/Maven y ejecutándolo contra un dominio público de prueba.
