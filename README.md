@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🕵️ Haker (Java)
+# 🕵️ Analizador rápido de un sitio web
 
 **Analizador rápido de un sitio web: IP, puertos abiertos y cabeceras HTTP, con interfaz gráfica.**
 
